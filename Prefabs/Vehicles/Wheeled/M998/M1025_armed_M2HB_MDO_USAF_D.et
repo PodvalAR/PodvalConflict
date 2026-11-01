@@ -15,5 +15,12 @@ Vehicle : "{818BD2D100635224}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_MDO_
     }
    }
   }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Roof {
+     Prefab "{9D0BDABC0C7BF0C8}Prefabs/Vehicles/Wheeled/M998/VehParts/M1025_roof_M2HB_PAS13G_USAF_D.et"
+    }
+   }
+  }
  }
 }

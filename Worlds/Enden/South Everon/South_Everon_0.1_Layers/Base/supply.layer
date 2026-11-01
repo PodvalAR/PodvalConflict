@@ -17,6 +17,27 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
  {
   coords 9055.766 124.563 2750.198
  }
+ {
+  coords 4638.741 78.932 4735.336
+ }
+ {
+  coords 7622.875 123.252 4968.82
+ }
+ {
+  coords 4953.144 20.487 4094.006
+ }
+ {
+  coords 5788.29 2.835 3547.69
+ }
+ {
+  coords 6913.126 58.175 4489.848
+ }
+ {
+  coords 10981.426 25.673 1579.123
+ }
+ {
+  coords 9227.123 85.295 1572.072
+ }
 }
 GenericEntity : "{38464762C5D374D2}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_01_Campaign.et" {
  coords 9072.813 118.115 2670.444
@@ -36,8 +57,44 @@ $grp GenericEntity : "{47789BA6E9CA2928}Prefabs/MP/Campaign/SupplyDepots/SupplyC
   angles 0 -127.263 0
  }
  {
-  coords 6921.211 59.201 4485.177
-  angles -4.003 -53.917 -5.112
+  coords 6919.982 59.127 4487.151
+  angles -4.411 -139.264 3.364
+ }
+ {
+  coords 4631.569 78.277 4726.344
+  angles 0 85.299 0
+ }
+ {
+  coords 7650.392 126.71 4945.206
+  angles -0.419 83.29 -1.152
+ }
+ {
+  coords 4949.419 20.516 4089.398
+  angles 0 -12.72 0
+ }
+ {
+  coords 6947.613 58.638 4479.493
+  angles -1.046 -145.175 -4.105
+ }
+ {
+  coords 9238.425 85.966 1535.137
+  angles 0 -31.59 0
+ }
+ {
+  coords 9232.55 85.265 1571.975
+  angles 1.982 -124.563 -0.278
+ }
+ {
+  coords 10968.996 27.027 1584.435
+  angles 1.348 -100.806 -8.425
+ }
+ {
+  coords 10970.369 24.69 1566.195
+  angles 12.566 0.508 3.248
+ }
+ {
+  coords 10953.365 25.029 1567.644
+  angles 10.872 7.893 0
  }
 }
 $grp GenericEntity : "{6010D9A8FCCB7E38}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_05_Campaign_HQC.et" {
@@ -65,6 +122,10 @@ $grp GenericEntity : "{6010D9A8FCCB7E38}Prefabs/MP/Campaign/SupplyDepots/SupplyC
   coords 7603.209 166.156 4233.272
   angles 0 -74.811 0
  }
+ {
+  coords 4643.011 78.44 4755.574
+  angles -3.624 -98.984 0.612
+ }
 }
 $grp GenericEntity : "{8576AB93B8D2708F}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_03_Campaign_HQC.et" {
  {
@@ -83,6 +144,42 @@ $grp GenericEntity : "{8576AB93B8D2708F}Prefabs/MP/Campaign/SupplyDepots/SupplyC
   coords 9947.743 2.442 1559.662
   angles 0 -165.033 0
  }
+ {
+  coords 4631.422 77.93 4738.203
+  angles 0 87.072 0
+ }
+ {
+  coords 6564.729 86.406 5278.927
+  angles 0 134.248 0
+ }
+ {
+  coords 7326.124 139.062 2499.995
+  angles -0.576 49.968 -0.685
+ }
+ {
+  coords 6555.503 3.441 2357.38
+  angles -2.746 120.765 2.183
+ }
+ {
+  coords 7357.133 122.313 5206.23
+  angles 0 116.127 0
+ }
+ {
+  coords 4960.975 20.543 4090.777
+  angles 0 -11.092 0
+ }
+ {
+  coords 5792.969 1.764 3566.115
+  angles 0 -143.068 0
+ }
+ {
+  coords 5785.976 3.367 3530.54
+  angles 0 42.143 0
+ }
+ {
+  coords 5777.553 3.215 3540.786
+  angles 0.282 45.789 0.759
+ }
 }
 $grp GenericEntity : "{C63BFEEA9DE1CF26}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_05_Campaign.et" {
  {
@@ -90,6 +187,23 @@ $grp GenericEntity : "{C63BFEEA9DE1CF26}Prefabs/MP/Campaign/SupplyDepots/SupplyC
   angles 0 125.858 0
  }
  {
-  coords 6908.011 57.271 4496.599
+  coords 7619.261 122.815 4963.346
+  angles -1.189 -18.955 -6.192
+ }
+ {
+  coords 6556.545 86.406 5272.948
+  angles 0 135.266 0
+ }
+ {
+  coords 7309.923 139.033 2525.221
+  angles 0.513 -34.96 0.734
+ }
+ {
+  coords 6562.85 3.679 2369.155
+  angles -2.134 127.342 -1.628
+ }
+ {
+  coords 7382.712 121.784 5195.948
+  angles 0 -66.361 0
  }
 }

@@ -1,0 +1,58 @@
+GenericEntity : "{A89BC9D55FFB4CD8}Prefabs/Weapons/MachineGuns/PKM/MG_PKM.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames + {
+    "{1B12D19251132FDE}Sounds/Weapons/Machineguns/PKM/Weapons_Machineguns_PKM_Shot_Suppressed_SuperSonic.acp"
+   }
+  }
+  SCR_WeaponStatsManagerComponent "{6AB705DCCD3DB768}" {
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{6AB705D9A6385093}" {
+     AttachmentSlot InventoryStorageSlot B51_rail {
+      PivotID "w_topcover"
+      Prefab "{D9C50A954F8CAC2E}Prefabs/Weapons/Attachments/Rails/b51/b51.et"
+     }
+    }
+    AttachmentSlotComponent "{B502E4DC8A9E835E}" {
+     AttachmentSlot InventoryStorageSlot optics {
+      PivotID "w_topcover"
+     }
+    }
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     components {
+      AttachmentSlotComponent "{6AB705DCCD3DB75C}" {
+       AttachmentSlot InventoryStorageSlot Muzzle {
+        PivotID "slot_barrel_muzzle"
+       }
+       AttachmentType AttachmentMuzzle762_54 "{6AB705DCCD3DB4A5}" {
+       }
+       ShowInInspection 1
+      }
+      CaseEjectingEffectComponent "{5534BB9B9A3E36C0}" {
+       OverrideByAttachment 1
+      }
+      SCR_MuzzleEffectComponent "{C9B3271BB22CDB68}" {
+       OverrideByAttachment 1
+      }
+     }
+    }
+   }
+  }
+  ActionsManagerComponent "{A29AE67FF4D82B0F}" {
+   ActionContexts {
+    UserActionContext "{6AB705DCCD3DB4A0}" {
+     UIInfo SCR_ActionContextUIInfo "{6AB705DCCD3DB4A3}" {
+     }
+     ContextName "muzzle"
+     Position PointInfo "{6AB705DCCD3DB4AD}" {
+      PivotID "slot_barrel_muzzle"
+     }
+    }
+   }
+  }
+ }
+ coords 0 -0.029 0
+}

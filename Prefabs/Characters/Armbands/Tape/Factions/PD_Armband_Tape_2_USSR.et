@@ -1,0 +1,25 @@
+GameEntity : "{3A578D3BC86EF2EE}Prefabs/Characters/Armbands/Tape/Armband_Tape_Red.et" {
+ ID "61E43A54A15F05C3"
+ components {
+  InventoryItemComponent "{61E43A54A15F05DC}" {
+   Attributes SCR_ItemAttributeCollection "{61E43A54A15F05D0}" {
+    ItemDisplayName SCR_InventoryUIInfo "{61E43A54A15F05EC}" {
+     Name "#WCS-Armband_Tape_Name - #AR-Faction_USSR"
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{6ABC9727C19CC548}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{6ABC9727C19CC552}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{6ABC9727C19CC55E}" {
+      m_AffiliatedFactionKey "USSR"
+      m_iOutfitFactionValue 50
+     }
+    }
+   }
+  }
+  WCS_FactionAffiliatedEquipmentComponent "{6ABC9727C19CC558}" {
+   AffiliatedFaction "USSR"
+  }
+ }
+}

@@ -10,6 +10,8 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
   ChimeraAIPathfindingComponent "{5676B7807269CA5B}" {
    Enabled 0
   }
+  HQSPP_VehicleNoFireTagComponent "{6AA9243A852BC634}" {
+  }
   MeshObject "{51DAA09FEFBFC0E7}" {
    Object "{5F4DED8F4CF97847}model/2a65_vehicle.xob"
   }
@@ -74,6 +76,7 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
      }
      SCR_EntityBudgetValue "{6A72E87A7209F8B3}" {
       m_BudgetType RANK_CAPTAIN
+      m_Value 5
      }
     }
     m_aOccupantFillCompartmentTypes +{

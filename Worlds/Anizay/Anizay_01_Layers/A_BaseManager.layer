@@ -73,8 +73,14 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{E363105740A95BA9}Prefabs/MP/Modes/Co
     }
    }
   }
+  SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
+   m_sConfigPath "{07D8AD6193B75615}Configs/NameTags/PD_NametagFriendlies.conf"
+  }
   SCR_PlayerSpawnPointManagerComponent "{68F6CAE64ED4B671}" {
    m_eDeployableSpawnPointBudgetType NONE
+  }
+  SCR_XPHandlerComponent "{68F6CAE64ECA0601}" {
+   m_sXPRewardsConfig "{EBE5C74129D4D279}Configs/Campaign/PD_CampaignXPRewards.conf"
   }
  }
  coords 3506.101 133.633 6648.2

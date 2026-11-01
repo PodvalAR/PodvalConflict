@@ -1,0 +1,30 @@
+Vehicle : "{7B77320AE3CBD289}Prefabs/Vehicles/Helicopters/UH60/UH-60_Gunship_base.et" {
+ ID "6910AB9493C73382"
+ components {
+  MeshObject "{6910AB948A4EF307}" {
+   Materials {
+    MaterialAssignClass "{6A752D01C526CB3D}" {
+     SourceMaterial "body"
+     AssignedMaterial "{1B8784E0C6DFF8BA}XOB/Data/body_black.emat"
+    }
+    MaterialAssignClass "{6A752D01C526CB03}" {
+     SourceMaterial "extender"
+     AssignedMaterial "{70B66227C9C664F4}XOB/Data/extender_black.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{6916DC2EBFB95A8F}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{6916DC2E4946750C}" {
+    Name "UH-60 Gunship Black"
+    m_Image "{6F1EE55805817FAF}Assets/UH60_tump/2026.04.29 19.04.39.282(super).edds"
+   }
+  }
+  SlotManagerComponent "{693717EA5E627710}" {
+   Slots {
+    RegisteringComponentSlotInfo Side_mounts {
+     Prefab "{38711CF9542717D2}Prefabs/Vehicles/Core/PD_UH-60_Side_Mount_black.et"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+GenericEntity : "{D19BEA22A08BFAD7}Prefabs/Weapons/Launchers/Grom-M_PIORUN/Launcher_Grom-M_PIORUN.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{B502E4DC8A9E835E}" {
+     AttachmentSlot InventoryStorageSlot optics {
+      Prefab "{76DB98B0A2918619}Prefabs/Weapons/Attachments/Optics/Grom-M_PIORUN_Scope/PD_Optic_Piorun_NV.et"
+     }
+    }
+   }
+  }
+ }
+}

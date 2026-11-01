@@ -1,0 +1,69 @@
+GenericEntity : "{A61660BEF755023A}Prefabs/Tests/Clean112/M32_CleanSixClosed112.et" {
+ ID "8D2AE7BDB676EAD1"
+ components {
+  M32_ChildCartridgeVisual112Component "{6ABAE7C1653FF920}" {
+   m_CylinderOffset 0 0.049 -0.057
+  }
+  M32_FixedFeed118Component "{6ABAE7C1653FF930}" {
+  }
+  M32_Reserve118 "{6ABAE7C1653FF932}" {
+   Attributes SCR_ItemAttributeCollection "{6ABAE7C1653FF93F}" {
+    ItemPhysAttributes ItemPhysicalAttributes "{6ABAE7C1653FF938}" {
+     Weight 0
+     SizeSetupStrategy Manual
+     ItemDimensions 20 20 20
+     ItemVolume 2000
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{6ABAE7C1653FF905}" {
+     IkSettings {
+      ItemIKSettings "{6ABAE7C1653FF906}" {
+       MovementSpeedRange 0 1
+       IkSettingsStand 0x7 0
+       IkSettingsCrouch 0x7 0
+       IkSettingsProne 0x7 0
+      }
+      ItemIKSettings "{6ABAE7C1653FF901}" {
+      }
+      ItemIKSettings "{6ABAE7C1653FF903}" {
+       MovementSpeedRange 1 2.5
+       IkSettingsStand 0x7 0
+       IkSettingsCrouch 0x7 0
+       IkSettingsProne 0x6 0
+      }
+      ItemIKSettings "{6ABAE7C1653FF902}" {
+       ProneTurn 1
+       MovementSpeedRange 2.5 3
+       IkSettingsStand 0x7 0
+       IkSettingsCrouch 0x6 0
+       IkSettingsProne 0x6 0
+      }
+     }
+     AnimationInstance "{0350283642830782}anims/workspaces/player/player_main_rifle.asi"
+     AnimationIKPose "{A320A6602610A810}Assets/M32/Animations/p_m32_fingers97.anm"
+    }
+   }
+   Priority -10
+   StoragePurpose 0x2 0x1
+   UseVirtualInventoryReplication 0
+   m_fMaxWeight 20
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB07CFF6712A}" {
+     Name "M32 MGL"
+     Description "Lance-grenades 40 mm a six chambres / Six-shot 40 mm grenade launcher. HE, HEDP, fumigenes / smoke, eclairantes / flares."
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52BAB5E48C906DB8}" {
+      CameraPreset Right
+      CameraOrbitAngles 0 0 0
+      CameraDistanceToItem 1
+      CameraOffset 0 0 0
+      FOV 30
+      AspectRatio 2.5
+     }
+    }
+   }
+  }
+ }
+}

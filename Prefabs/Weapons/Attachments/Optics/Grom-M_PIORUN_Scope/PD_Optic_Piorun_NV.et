@@ -1,0 +1,90 @@
+GenericEntity : "{966B4E5523D2F166}Prefabs/Weapons/Attachments/Optics/WeaponOptic_Base.et" {
+ ID "4BA426CBAED42A14"
+ components {
+  InventoryItemComponent "{52627A1F45CD4EB6}" {
+   Attributes SCR_ItemAttributeCollection "{52627A1EBB0698FD}" {
+    ItemDisplayName UIInfo "{5D0CC83435B5584E}" {
+     Name "Grom-M Piorun Scope"
+     Description "Piorun scope with a built-in NV"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{5D0CC83435B55848}" {
+     Weight 0.42
+     ItemVolume 600
+     RestingUP Left
+     RestingAdditiveOffsetLS 0.03 0 0
+    }
+    CustomAttributes {
+     WeaponAttachmentAttributes "{5284D858FFF9BE66}" {
+      AttachmentType AttachmentOpticsPiorun "{6ABB1B48422F5CDC}" {
+      }
+     }
+     PreviewRenderAttributes "{52D69389645B4E4D}" {
+      CameraDistanceToItem 0.5
+     }
+    }
+   }
+  }
+  KUKA_PiorunSightsComponent "{5D0CC83435B55855}" {
+   SightsPosition PointInfo "{5D0CC83435B55853}" {
+    Offset -0.041 0.033 -0.16
+   }
+   SightsFOVInfo SCR_SightsZoomFOVInfo "{6ABB1B48422F5C2F}" {
+    m_fBaseZoom 1.5
+    m_fZoomMax 1.5
+   }
+   SightsPointFront PointInfo "{6ABB1B48422F5C28}" {
+    Offset -0.041 -0.0191 0.03
+   }
+   SightsPointRear PointInfo "{6ABB1B48422F5C2A}" {
+    Offset -0.041 0.032 -0.07
+   }
+   CameraRecoilAmount -0.9
+   SoundInt 10001
+   m_sReticleTexture "{46315FA18288D282}Assets/Weapons/Attachments/Optics/Grom-M_PIORUN/Data/Piorun_Layout.edds"
+   m_sReticleGlowTexture "{46315FA18288D282}Assets/Weapons/Attachments/Optics/Grom-M_PIORUN/Data/Piorun_Layout.edds"
+   m_bHasIllumination 1
+   m_ReticleColor 0.397 0.301 0 1
+   m_cReticleTextureIllumination 0.184 0.142 0 1
+   m_sFilterTexture ""
+   m_fVignetteScale 0.6
+   m_bShouldHideParentParentObject 1
+   m_rScopeHDRMatrial "{EF0B930EB3FDF494}Assets/Weapons/Attachments/Optics/Grom-M_PIORUN/Data/Optic_Piorun_HDR.emat"
+   m_vMainCameraOffsetUnfocused 0 0 0.02
+   m_fObjectiveFov 10
+   m_fObjectiveScale 1
+   m_fReticleAngularSize 5
+   m_fReticlePortion 0.5
+   m_fReticleBaseZoom 1
+   m_fMagnification 1.5
+   m_sNVGrainMaterial "{7552943AE73B4ED5}Assets/Weapons/Attachments/Optics/Grom-M_PIORUN/Data/Optic_Piorun_NV_Grain.emat"
+   m_sNVHDRMaterial "{8D4868778E5CF46F}Assets/Weapons/Attachments/Optics/Grom-M_PIORUN/Data/Optic_Piorun_NV_HDR.emat"
+  }
+  MeshObject "{5D0CC83435B55858}" {
+   Object "{BA3D12B07877504C}Assets/Weapons/Launchers/Grom-M_PIORUN/Grom_Piorun_Scope.xob"
+  }
+  ActionsManagerComponent "{5284E0EFF569AD07}" {
+   ActionContexts {
+    UserActionContext "{5284E0EFF4E818E9}" {
+     Position PointInfo "{5284E0EFC526E6F0}" {
+      Offset 0 0.0744 0.0041
+     }
+    }
+   }
+   additionalActions {
+    SCR_AttachItemFromInventoryAction "{5D0CC83435B55B88}" {
+     ParentContextList {
+      "optic"
+     }
+     UIInfo SCR_ActionUIInfo "{5D0CC83435B55B89}" {
+      Name "Attach: "
+     }
+    }
+    SCR_AttachementAction "{5D0CC83435B55B8D}" {
+     UIInfo SCR_ActionUIInfo "{5D0CC83435B55B8A}" {
+      Name "Detach: "
+     }
+    }
+   }
+  }
+ }
+}

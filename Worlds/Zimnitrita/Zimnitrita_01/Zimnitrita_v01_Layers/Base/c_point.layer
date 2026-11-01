@@ -1,0 +1,29 @@
+$grp GenericEntity : "{2E4F096844CDC14B}Prefabs/Systems/MilitaryBase/ConflictControlPoint.et" {
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{621EB97024DABD3C}" {
+    m_iRadius 65
+   }
+  }
+  coords 12442.205 51.813 9730.374
+  angles 0 -88.117 0
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{621EB97024DABD3C}" {
+    m_iRadius 65
+   }
+  }
+  coords 12088.75 41.563 9963.727
+  angles 0 94.699 0
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{621EB97024DABD3C}" {
+    m_iRadius 65
+   }
+  }
+  coords 11628.096 44.125 9580.056
+  angles 0 -84.1 0
+ }
+}

@@ -1,0 +1,70 @@
+GenericEntity : "{28866E98F3970DFE}Prefabs/Weapons/Core/MuzzleDevice_base.et" {
+ ID "4BA426CBAED42A14"
+ components {
+  InventoryItemComponent "{52627A1F45CD4EB6}" {
+   Attributes SCR_ItemAttributeCollection "{52627A1EBB0698FD}" {
+    ItemDisplayName UIInfo "{6AB72C83FA4F7320}" {
+     Name "#TF-Attachment-Suppressor_PKM_Name"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AB72C83FA4F732B}" {
+     Weight 0.99
+     SizeSetupStrategy Manual
+     ItemVolume 200
+    }
+    CustomAttributes {
+     SCR_WeaponAttachmentSuppressorAttributes "{5284D858FFF9BE66}" {
+      AttachmentType AttachmentMuzzle762_54 "{618A843CE28C7529}" {
+      }
+      m_fMuzzleSpeedCoefficient 1
+      m_fMuzzleDispersionFactor 0.95
+      m_fExtraObstructionLength 0.24
+      m_vLinearFactors 1 0.85 1
+      m_vAngularFactors 0.9 0.9 1
+      m_vTurnFactors 0.9 0.9 1
+     }
+     PreviewRenderAttributes "{52D69389645B4E4D}" {
+      CameraPreset Right
+      ItemRenderRotation 0 0 45
+      FOV 15
+      AspectRatio 1
+     }
+     SCR_WeaponAttachmentObstructionAttributes "{6AB72C83FA4F7330}" {
+      AttachmentType AttachmentMuzzle762_54 "{6AB72C83FA4F7332}" {
+      }
+      m_aObstructedAttachmentTypes {
+       AttachmentBayonet "{6AB72C83FA4F733C}" {
+       }
+      }
+     }
+    }
+    m_Size SLOT_1x1
+   }
+  }
+  MeshObject "{5C46D45E03D7AD12}" {
+   Object "{DB4B5DDD64AE1401}Assets/Weapons/Attachments/Muzzle/PKM/DTKP_pkm.xob"
+  }
+  SCR_MuzzleEffectComponent "{6AB72C83FA4F7339}" {
+   ParticleEffect "{091997F8F8C15516}Particles/Weapon/Attachments/Suppressor_PBS4.ptc"
+   EffectPosition EntitySlotInfo Part {
+    Offset 0 0 0.2355
+   }
+   ResetOnFire 0
+  }
+  SCR_SoundDataComponent "{5B18D200265FA2CB}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D2091B885AE6}" {
+     m_sSoundProject "{5BDBACC1D71C41AB}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_Attachments_Suppressor.acp"
+    }
+    SCR_AudioSourceConfiguration "{61A28279C00E0A2D}" {
+     m_sSoundProject "{5BDBACC1D71C41AB}Sounds/Weapons/_SharedData/PickUp/Weapons_PickUp_Attachments_Suppressor.acp"
+    }
+   }
+  }
+  ActionsManagerComponent "{5284E0EFF569AD07}" {
+   additionalActions {
+    SCR_EquipWeaponAttachment "{5284E0EFDA00C63B}" {
+    }
+   }
+  }
+ }
+}

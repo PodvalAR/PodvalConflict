@@ -37,6 +37,39 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager_podval_base1 : "{1DB64
 }
 SCR_GameModeCampaign GameMode_Campaign1 : "{3B230AAC5252108F}Prefabs/MP/Modes/Conflict/GameMode_Campaign.et" {
  components {
+  RHS_AdditionalGameModeSettingsComponent "{61AE627E9607513B}" {
+   m_CallInSupportsConfig SCR_CallInSupportContainerConfig "{621B2B44550E77F5}" {
+    m_aCallIns {
+     SCR_CallInSupportContainer "{613B10C78ECB03E7}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{613B10C78D6ED9B3}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{613B10C7889A9423}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{613B10C789A6B276}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{624ED09013D608AA}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{624ED090108265B6}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{624ED0900E163700}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{624ED0900F1BAFE1}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+     SCR_CallInSupportContainer "{625128CEE7B354FA}" {
+      m_iMinNumberOfSquadMembers 1
+     }
+    }
+   }
+  }
   SCR_AdditionalGameModeSettingsComponent "{6170E11C3C452ACC}" {
    m_bAdditionalArtilleryOrderDistancePenalty 1
   }
@@ -439,7 +472,7 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{3B230AAC5252108F}Prefabs/MP/Modes/Co
    m_sMarkerCfgPath "{3583D42139D9A10B}Configs/Map/CampaignMapMarkerConfig.conf"
   }
   SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
-   m_sConfigPath "{09F7AAA14A642683}Configs/NameTags/NametagFriendlies.conf"
+   m_sConfigPath "{07D8AD6193B75615}Configs/NameTags/PD_NametagFriendlies.conf"
   }
   SCR_PerceivedFactionManagerComponent "{61AA7E6E0C6A76F9}" {
    m_eCharacterPerceivedFactionOutfitType HIGHEST_VALUE
@@ -574,7 +607,7 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{3B230AAC5252108F}Prefabs/MP/Modes/Co
    }
   }
   SCR_XPHandlerComponent "{5CAAA397E5408ABF}" {
-   m_sXPRewardsConfig "{8227B4636C73C5B5}Configs/Campaign/CampaignXPRewards.conf"
+   m_sXPRewardsConfig "{EBE5C74129D4D279}Configs/Campaign/PD_CampaignXPRewards.conf"
    m_fVehicleRepairXPMultiplier 0.5
   }
  }
@@ -4453,7 +4486,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords -8.366 0.236 7.413
@@ -4464,7 +4496,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords -179.121 0.954 -61.581
@@ -4492,7 +4523,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords 2.197 -0.451 14.954
@@ -4503,7 +4533,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords 261.329 17.713 -34.628
@@ -4531,7 +4560,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords 15.159 1.911 21.139
@@ -4542,7 +4570,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords 211.941 6.148 -106.438
@@ -4570,7 +4597,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords 2.86 0.161 -15.868
@@ -4581,7 +4607,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords 139.267 -5.251 -344.776
@@ -4609,7 +4634,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords 9.012 -1 -18.064
@@ -4620,7 +4644,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords -212.207 -11.708 -53.921
@@ -4648,7 +4671,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords 12.978 -0.107 -1.21
@@ -4659,7 +4681,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords -256.299 -42.727 -320.895
@@ -4687,7 +4708,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords -1.344 -0.952 10.801
@@ -4698,7 +4718,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords 470.978 -38.639 27.003
@@ -4726,7 +4745,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
      components {
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_eGroupType FIRETEAM
-       m_fAILimitThreshold 0.66
       }
      }
      coords 11.721 -0.374 -8.335
@@ -4737,7 +4755,6 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
       SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
        m_bPickRandomGroupType 1
        m_iRespawnPeriod 600
-       m_fAILimitThreshold 0.66
       }
      }
      coords -46.583 -71.324 356.038
@@ -8297,7 +8314,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_bPickRandomGroupType 1
-    m_fAILimitThreshold 0.33
    }
   }
   coords 7359.477 9.96 6673.104
@@ -8316,7 +8332,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 1265.273 51.879 6299.734
@@ -8335,7 +8350,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.33
    }
   }
   coords 5019.788 15.324 3971.579
@@ -8345,17 +8359,11 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
     m_eGroupType TEAM_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4918.985 44.314 11787.571
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 7446.37 162.753 4365.29
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -8372,26 +8380,15 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 3894.304 15.704 8506.065
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 5033.074 42.077 8999.515
  }
  {
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 1292.724 37.716 6038.14
@@ -8425,7 +8422,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5193.95 16.077 4017.727
@@ -8435,7 +8431,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4953.892 28.38 11979.468
@@ -8464,7 +8459,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{2FCBE5C76E285A7B}Prefabs/AI/Waypoints/AIWaypoint_DefendSmall.et"
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.66
    }
   }
   coords 7468.462 172.085 4268.806
@@ -8473,7 +8467,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 3349.928 159.932 5765.312
@@ -8482,7 +8475,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 3901.461 15.323 8434.833
@@ -8491,7 +8483,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 6877.277 67.435 8640.186
@@ -8525,41 +8516,28 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG_ELITE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5344.747 27.021 8359.466
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.66
-   }
-  }
   coords 4380.505 56.613 6164.929
  }
  {
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5581.093 29.342 9841.707
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.66
-   }
-  }
   coords 4410.875 63.179 4966.041
  }
  {
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 3308.521 115.634 4395
@@ -8568,7 +8546,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 7052.374 120.102 6033.31
@@ -8577,7 +8554,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5777.584 215.562 7046.616
@@ -8602,7 +8578,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5263.642 64.215 5323.333
@@ -8611,7 +8586,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4143.957 39.876 7758.793
@@ -8620,7 +8594,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 7541.389 83.112 5507.414
@@ -8629,7 +8602,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 2619.037 92.622 5403.882
@@ -8638,7 +8610,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.36
    }
   }
   coords 4534.489 18.25 9551.688
@@ -8647,7 +8618,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5010.98 39.037 9051.135
@@ -8672,7 +8642,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 9233.248 60.021 2060.417
@@ -8681,7 +8650,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 3084.362 102.814 6232.226
@@ -8695,7 +8663,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5859.457 236.001 7256.802
@@ -8704,7 +8671,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 7679.219 341.214 3058.546
@@ -8713,7 +8679,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 8513.273 132.588 3379.27
@@ -8722,7 +8687,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG_ELITE
-    m_fAILimitThreshold 0.33
    }
   }
   coords 8191.141 217.871 4119.876
@@ -8744,17 +8708,11 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 10817.625 11.094 1532.585
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 11666.426 4.726 2109.413
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -8771,25 +8729,14 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 9317.226 229.764 1163.233
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.66
-   }
-  }
   coords 10364.765 34.596 382.235
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.63
-   }
-  }
   coords 8864.671 144.165 3197.527
   {
    SCR_DefendWaypoint : "{AAE8882E0DE0761A}Prefabs/AI/Waypoints/AIWaypoint_Defend_Hierarchy.et" {
@@ -8801,7 +8748,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.85
    }
   }
   coords 8100.73 223.219 4160.623
@@ -8811,7 +8757,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{2FCBE5C76E285A7B}Prefabs/AI/Waypoints/AIWaypoint_DefendSmall.et"
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.66
    }
   }
   coords 6463.401 97.333 5848.57
@@ -8825,7 +8770,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5222.404 78.114 5040.941
@@ -8835,7 +8779,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{2FCBE5C76E285A7B}Prefabs/AI/Waypoints/AIWaypoint_DefendSmall.et"
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4731.743 74.531 4402.22
@@ -8849,7 +8792,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4530.497 65.103 6306.161
@@ -8863,7 +8805,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG
-    m_fAILimitThreshold 0.33
    }
   }
   coords 3788.699 115.284 4964.143
@@ -8877,7 +8818,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG_ELITE
-    m_fAILimitThreshold 0.33
    }
   }
   coords 3043.762 118.563 5216.974
@@ -8896,7 +8836,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.33
    }
   }
   coords 2414.695 41.75 6388.086
@@ -8918,7 +8857,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 5362.213 18.633 9944.231
@@ -8937,7 +8875,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5252.574 38.666 11352.559
@@ -8946,17 +8883,11 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4869.346 111.136 8133.268
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 5021.211 26.283 9972.448
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -8973,7 +8904,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4924.061 36.194 9172.427
@@ -8983,7 +8913,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4715.884 15.185 9828.09
@@ -8994,7 +8923,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4560.725 28.296 10502.947
@@ -9004,7 +8932,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5261.388 26.051 9374.144
@@ -9023,11 +8950,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 5382.052 10.531 8732.01
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9054,17 +8976,11 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
     m_eGroupType TEAM_MG
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4716.721 128.651 8102.617
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 9329.498 84.486 2225.195
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9081,11 +8997,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 9107.287 73.552 2073.585
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9102,11 +9013,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 8040.518 233.334 3914.745
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9126,7 +9032,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_bPickRandomGroupType 1
-    m_fAILimitThreshold 0.33
    }
   }
   coords 7891.401 256.247 4046.83
@@ -9151,28 +9056,17 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 6717.853 18.021 4591.681
  }
  {
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 3437.558 119.17 4984.398
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 2392.061 113.944 5487.462
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9198,7 +9092,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.33
    }
   }
   coords 2547.969 88.165 5171.51
@@ -9229,7 +9122,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_bPickRandomGroupType 1
-    m_fAILimitThreshold 0.33
    }
   }
   coords 3000.55 121.982 5495.358
@@ -9263,7 +9155,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.33
    }
   }
   coords 3413.177 120.303 4952.403
@@ -9291,7 +9182,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4452.994 59.827 6270.025
@@ -9313,7 +9203,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4638.017 160.411 6915.8
@@ -9322,7 +9211,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4721.682 161.756 6998.693
@@ -9331,7 +9219,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4751.167 160.967 7153.148
@@ -9340,7 +9227,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4787.12 167.714 6918.276
@@ -9349,7 +9235,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4849.31 167.196 6917.554
@@ -9358,7 +9243,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4879.684 170.98 7036.141
@@ -9367,7 +9251,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG
-    m_fAILimitThreshold 0.33
    }
   }
   coords 7807.202 139.071 4963.825
@@ -9381,7 +9264,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 9459.021 42.516 1856.741
@@ -9397,7 +9279,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 8655.351 119.447 3150.6
@@ -9413,7 +9294,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 8116.673 221.732 4133.781
@@ -9429,7 +9309,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5966.546 95.324 5854.968
@@ -9445,7 +9324,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4641.198 111.319 8237.273
@@ -9461,7 +9339,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4563.67 21.323 9752.998
@@ -9477,7 +9354,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4916.885 27.73 11555.82
@@ -9487,7 +9363,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 6799.661 70.638 4820.233
@@ -9503,7 +9378,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5872.525 14.2 4363.19
@@ -9519,7 +9393,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5220.943 74.179 5095.523
@@ -9535,7 +9408,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 3778.432 115.36 4993.364
@@ -9551,7 +9423,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 6888.915 132.769 7037.478
@@ -9567,7 +9438,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG_ELITE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5624.222 214.068 7089.961
@@ -9583,7 +9453,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 2982.019 28.551 6955.078
@@ -9599,7 +9468,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4033.818 112.678 6686.873
@@ -9615,7 +9483,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 1521.799 53.757 5967.59
@@ -9631,7 +9498,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 2111.386 109.675 5420.088
@@ -9647,7 +9513,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG_ELITE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 8666.516 119.832 2720.916
@@ -9663,7 +9528,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5102.676 38.023 10418.101
@@ -9754,7 +9618,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4962.785 28.873 10631.666
@@ -9770,7 +9633,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5357.991 18.987 9974.426
@@ -9780,7 +9642,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 8039.816 32.982 1426.49
@@ -9791,11 +9652,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 7459.137 127.305 2178.399
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9815,7 +9671,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG_ELITE
-    m_fAILimitThreshold 0.33
    }
   }
   coords 8449.144 189.718 2690.017
@@ -9825,7 +9680,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
     m_iRespawnPeriod 900
-    m_fAILimitThreshold 0.33
    }
   }
   coords 9329.276 196.852 1142.615
@@ -9868,11 +9722,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 7093.684 156.588 2077.68
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9889,11 +9738,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 7563.323 195.156 2523.088
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9919,7 +9763,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_bPickRandomGroupType 1
-    m_fAILimitThreshold 0.33
    }
   }
   coords 6927.301 59.149 3642.677
@@ -9930,11 +9773,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 11243.326 16.744 2739.2
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -9981,11 +9819,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 9448.576 326.595 3907.756
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10005,11 +9838,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 9278.509 9.207 5132.965
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10032,7 +9860,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 7453.206 23.383 6695.645
@@ -10047,11 +9874,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 6495.759 168.117 7577.241
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10068,11 +9890,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 6370.154 74.126 8459.67
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10092,11 +9909,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 5608.667 69.549 8162.819
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10113,7 +9925,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4168.824 37.78 7793.855
@@ -10138,7 +9949,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.33
    }
   }
   coords 3800.875 59.781 7040.963
@@ -10152,7 +9962,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4064.88 23.542 9016.972
@@ -10174,11 +9983,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 3868.777 14.082 7859.938
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10198,17 +10002,11 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.33
    }
   }
   coords 2915.593 86.941 6381.577
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 3060.843 26.079 6958.682
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10229,7 +10027,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{2FCBE5C76E285A7B}Prefabs/AI/Waypoints/AIWaypoint_DefendSmall.et"
     m_eGroupType TEAM_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 3785.455 158.399 4188.996
@@ -10238,7 +10035,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 2637.511 73.447 4726.806
@@ -10257,11 +10053,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 6002.668 96.421 5295.934
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10278,11 +10069,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 7460.454 173.273 4126.067
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10308,7 +10094,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 7187.291 138.968 4328.477
@@ -10317,7 +10102,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4463.99 10.937 11284.336
@@ -10342,11 +10126,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 9689.182 13.159 1541.96
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10366,11 +10145,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.33
-   }
-  }
   coords 9848.209 7.482 1614.384
   {
    $grp SCR_AIWaypoint : "{FBA8DC8FDA0E770D}Prefabs/AI/Waypoints/AIWaypoint_Patrol_Hierarchy.et" {
@@ -10396,7 +10170,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.33
    }
   }
   coords 10323.226 15.01 1664.405
@@ -10405,7 +10178,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 9990.33 2.333 1553.215
@@ -10414,7 +10186,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_MG
-    m_fAILimitThreshold 0.66
    }
   }
   coords 9453.916 42.516 1851.122
@@ -10430,7 +10201,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType TEAM_SNIPER
-    m_fAILimitThreshold 0.66
    }
   }
   coords 8808.477 124.262 3083.607
@@ -10447,17 +10217,11 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{2FCBE5C76E285A7B}Prefabs/AI/Waypoints/AIWaypoint_DefendSmall.et"
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.66
    }
   }
   coords 7688.413 377.924 3057.468
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.66
-   }
-  }
   coords 6778.214 69.073 4848.886
   angles 2.409 117.21 -0.772
   {
@@ -10468,11 +10232,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   }
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.66
-   }
-  }
   coords 6780.158 69.165 4847.886
   angles 2.409 117.21 -0.772
   {
@@ -10486,17 +10245,11 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_TEAM
-    m_fAILimitThreshold 0.66
    }
   }
   coords 4437.845 63.179 4969.825
  }
  {
-  components {
-   SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
-    m_fAILimitThreshold 0.66
-   }
-  }
   coords 5753.71 200.497 6932.935
   angles -7.165 -79.122 -0.469
   {
@@ -10511,7 +10264,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.66
    }
   }
   coords 5856.694 273.537 7259.324
@@ -10525,7 +10277,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType PARTISAN_SNIPER
-    m_fAILimitThreshold 0.33
    }
   }
   coords 5606.426 54.89 9161.504
@@ -10540,7 +10291,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_sDefaultWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
     m_eGroupType TEAM_AT
-    m_fAILimitThreshold 0.33
    }
   }
   coords 4447.355 12.781 10750.005
@@ -10575,7 +10325,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType SQUAD_RIFLE
-    m_fAILimitThreshold 0.33
    }
   }
   coords 3122.321 118.563 5225.8
@@ -10597,7 +10346,6 @@ $grp GenericEntity : "{9273AB931008C271}Prefabs/Systems/AmbientPatrol/AmbientPat
   components {
    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
     m_eGroupType FIRETEAM
-    m_fAILimitThreshold 0.75
    }
   }
   coords 3464.216 173.028 5745.343

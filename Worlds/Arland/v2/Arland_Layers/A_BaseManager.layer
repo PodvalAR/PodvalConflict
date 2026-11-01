@@ -8,6 +8,23 @@ SCR_CampaignFactionManager CampaignOriginalFactionManager_podval_base1 : "{1DB64
  coords 2018.032 46.079 2080.646
  Factions {
   SCR_CampaignFaction "{50B30C3ADB052C80}" {
+   m_aEntityCatalogs {
+    SCR_EntityCatalogMultiList "{68E533DA794BA43C}" {
+     m_aMultiLists {
+      SCR_EntityCatalogMultiListEntry "{68E49621323CB3F9}" {
+       m_aEntities {
+        SCR_EntityCatalogInventoryItem "{68E49621323CB3EE}" {
+         m_aEntityDataList {
+          SCR_ArsenalItem "{68E49621323CB3ED}" {
+           m_iSupplyCost 5
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
    m_aStartingVehicles {
     "{3277F8B1FA06A2BD}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_USAF.et"
     "{3277F8B1FA06A2BD}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_USAF.et"
@@ -73,6 +90,9 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{E363105740A95BA9}Prefabs/MP/Modes/Co
      }
     }
    }
+  }
+  SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
+   m_sConfigPath "{07D8AD6193B75615}Configs/NameTags/PD_NametagFriendlies.conf"
   }
   SCR_PlayerSpawnPointManagerComponent "{68F6CAE64ED4B671}" {
    m_eDeployableSpawnPointBudgetType NONE

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{CA89DCC998746278}Prefabs/Weapons/Rifles/M4A1/URG-I/Raiders/PD_Rifle_M4A1_URGI_115_RIS_Raider_EXPS3_S.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

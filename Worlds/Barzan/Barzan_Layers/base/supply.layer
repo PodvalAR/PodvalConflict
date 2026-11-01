@@ -10,13 +10,44 @@ $grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupp
   coords 1179.669 3.5 2725.769
  }
  {
-  coords 2312.371 14.006 2349.041
+  coords 2316.1 14.006 2346.027
+ }
+ {
+  coords 2861.585 5.961 2331.849
  }
 }
 $grp GenericEntity : "{2EA9E10F2E9C0A36}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_04_Campaign_HQC.et" {
  {
   coords 1443.515 2.082 756.709
   angles 0.62 98.837 -0.217
+  {
+   GenericEntity {
+    ID "5D453938FA2CE085"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+    {
+     GenericEntity {
+      ID "5D453938F45912F0"
+      components {
+       SCR_ResourceComponent "{5D247A59598D71AE}" {
+        m_aContainers {
+         SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+          m_fResourceGain 100
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
  }
  {
   coords 1189.063 3.5 2768.674
@@ -31,11 +62,37 @@ $grp GenericEntity : "{2EA9E10F2E9C0A36}Prefabs/MP/Campaign/SupplyDepots/SupplyC
     ID "5D1ED92353BB9F49"
     coords -4.164 0 0.673
    }
+   GenericEntity {
+    ID "5D453938FA2CE085"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+   }
   }
  }
  {
   coords 1834.989 8.638 2447.155
   angles 0 -25.701 0
+  {
+   GenericEntity {
+    ID "5D453938FA2CE085"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+   }
+  }
  }
 }
 $grp GenericEntity : "{38464762C5D374D2}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_01_Campaign.et" {
@@ -88,10 +145,127 @@ $grp GenericEntity : "{47789BA6E9CA2928}Prefabs/MP/Campaign/SupplyDepots/SupplyC
   coords 2976.487 2.709 1960.984
   angles 0 -85.717 0
  }
+ {
+  coords 2870.909 5.936 2328.884
+  angles 0 129.16 0
+  {
+   GenericEntity {
+    ID "5D45393876460D01"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+       }
+      }
+     }
+    }
+    {
+     GenericEntity {
+      ID "5D453938619FC380"
+      components {
+       SCR_ResourceComponent "{5D247A59598D71AE}" {
+        m_aContainers {
+         SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+          m_bEnableResourceGain 1
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D453938619FC381"
+      components {
+       SCR_ResourceComponent "{5D247A59598D71AE}" {
+        m_aContainers {
+         SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+         }
+        }
+       }
+      }
+     }
+     GenericEntity {
+      ID "5D453938619FC383"
+      components {
+       SCR_ResourceComponent "{5D247A59598D71AE}" {
+        m_aContainers {
+         SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
 }
-GenericEntity : "{6010D9A8FCCB7E38}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_05_Campaign_HQC.et" {
- coords 1083.619 2.844 1425.762
- angles 0 129.064 0
+$grp GenericEntity : "{6010D9A8FCCB7E38}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_05_Campaign_HQC.et" {
+ {
+  coords 1083.619 2.844 1425.762
+  angles 0 129.064 0
+  {
+   GenericEntity {
+    ID "5D4539393E1536C3"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2860.965 6.256 2323.779
+  angles 0 139.791 0
+  {
+   GenericEntity {
+    ID "5D4539393E1536C3"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+        m_fResourceGainTimeout 5
+       }
+      }
+     }
+    }
+    {
+     GenericEntity {
+      ID "5D45393936823FC0"
+      components {
+       SCR_ResourceComponent "{5D247A59598D71AE}" {
+        m_aContainers {
+         SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+          m_fResourceGain 100
+          m_fResourceGainTimeout 5
+         }
+        }
+       }
+      }
+      coords -1.418 -0.001 0.305
+     }
+     GenericEntity {
+      ID "5D45393936823FC3"
+      components {
+       SCR_ResourceComponent "{5D247A59598D71AE}" {
+        m_aContainers {
+         SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+          m_fResourceGain 100
+          m_fResourceGainTimeout 5
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
 }
 GenericEntity : "{78E7F5C4FFC687D5}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_02_Campaign.et" {
  coords 1252.355 1.719 1232.488
@@ -101,18 +275,38 @@ $grp GenericEntity : "{8576AB93B8D2708F}Prefabs/MP/Campaign/SupplyDepots/SupplyC
  {
   coords 1166.083 3.709 516.191
   angles 2.945 -51.526 3.477
+  {
+   GenericEntity {
+    ID "5D45393876460D01"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+   }
+  }
  }
  {
   coords 852.602 0.83 1520.524
   angles 0 142.15 0
- }
- {
-  coords 2312.177 14.09 2338.373
-  angles 0 -4.89 0
- }
- {
-  coords 2339.169 16.529 2311.954
-  angles 0 96.773 0
+  {
+   GenericEntity {
+    ID "5D45393876460D01"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+   }
+  }
  }
 }
 $grp GenericEntity : "{C63BFEEA9DE1CF26}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_05_Campaign.et" {
@@ -172,6 +366,13 @@ $grp GenericEntity : "{C63BFEEA9DE1CF26}Prefabs/MP/Campaign/SupplyDepots/SupplyC
  }
  {
   coords 2300.038 14.315 2355.588
-  angles 0 -93.555 0
+  angles 0 88.45 0
+ }
+ {
+  coords 2309.3 14.058 2334.418
+  angles 0 -1.391 0
+ }
+ {
+  coords 2324.454 14.982 2333.076
  }
 }

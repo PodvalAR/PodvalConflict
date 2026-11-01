@@ -67,6 +67,9 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{E363105740A95BA9}Prefabs/MP/Modes/Co
     }
    }
   }
+  SCR_NametagConfigComponent "{571AA9E54FC9210D}" {
+   m_sConfigPath "{07D8AD6193B75615}Configs/NameTags/PD_NametagFriendlies.conf"
+  }
   SCR_PlayerSpawnPointManagerComponent "{68F6CAE64ED4B671}" {
    m_eDeployableSpawnPointBudgetType NONE
   }
@@ -79,7 +82,6 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{E363105740A95BA9}Prefabs/MP/Modes/Co
  m_fQuickSuppliesReplenishMultiplier 1
  m_iRegularSuppliesIncome 25
  m_iRegularSuppliesIncomeBase 5
- m_iRegularSuppliesIncomeExtra 1
  m_iSuppliesArrivalIntervalSource 15
 }
 SCR_LoadoutManager : "{BAA15BC173EA5FCA}Prefabs/MP/Campaign/CampaignOriginalLoadoutManager_podval_base.et" {

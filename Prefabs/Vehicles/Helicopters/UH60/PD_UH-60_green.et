@@ -1,0 +1,30 @@
+Vehicle : "{8440B0F28187BEC9}Prefabs/Vehicles/Helicopters/UH60/UH-60_base.et" {
+ ID "6910AB9493C73382"
+ components {
+  MeshObject "{6910AB948A4EF307}" {
+   Materials {
+    MaterialAssignClass "{6AB717880B322537}" {
+     SourceMaterial "body"
+     AssignedMaterial "{BBEF8E8F5876E6BB}XOB/Data/body_green.emat"
+    }
+    MaterialAssignClass "{6AB717880B322505}" {
+     SourceMaterial "extender"
+     AssignedMaterial "{D0DE6848576F7AF5}XOB/Data/extender_green.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{6916DC2EBFB95A8F}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{6916DC2E4946750C}" {
+    Name "UH-60 Green"
+    m_Image "{5FD1C7CE4413DF16}Assets/UH60_tump/2026.04.29 19.03.52.054(super).edds"
+   }
+  }
+  SlotManagerComponent "{693717EA5E627710}" {
+   Slots {
+    RegisteringComponentSlotInfo Fuel_probe {
+     Prefab "{E8400ECB6DD4FA00}Prefabs/Vehicles/Helicopters/UH1H/VehParts/UH-60_fuel_probe_green.et"
+    }
+   }
+  }
+ }
+}

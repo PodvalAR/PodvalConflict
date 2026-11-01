@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{E832E53F5101B5F0}Prefabs/Weapons/Launchers/Grom-M_PIORUN/PD_Launcher_Grom-M_PIORUN_Scope.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

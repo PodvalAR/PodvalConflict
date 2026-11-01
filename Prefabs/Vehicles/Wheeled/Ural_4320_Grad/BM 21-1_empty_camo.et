@@ -15,12 +15,19 @@ Vehicle : "{F4238420855F2BDE}Prefabs/Vehicles/Wheeled/Ural_4320_Grad/BM 21-1_emp
   }
   SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
    m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_sFaction "USSR"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE FACTION_USSR ENTITYTYPE_VEHICLE TRAIT_ARMED FACTION_USSR
+    }
     m_EntityBudgetCost {
      SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
       m_Value 2200
      }
     }
    }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "USSR"
   }
  }
  coords 4732.926 27.844 11171.76

@@ -1,0 +1,78 @@
+Turret : "{01B72E877A0CB229}Prefabs/Vehicles/Core/UH-60_Side_Mount_base.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{6A752D0E65E3B9CF}" {
+     SourceMaterial "extender"
+     AssignedMaterial "{70B66227C9C664F4}XOB/Data/extender_black.emat"
+    }
+   }
+  }
+  SCR_FireModeManagerComponent "{693AED0F1E1EFA5D}" {
+   m_aWeaponGroups {
+    SCR_WeaponGroup "{693AED0F317B0C9D}" {
+     m_sWeaponGroupName "Hellfire"
+     m_eFireMode SEQUENTIAL
+    }
+    SCR_WeaponGroup "{69CF6C95CCA40E7B}" {
+     m_sWeaponGroupName "Hellfire"
+     m_aWeaponsGroupIds {
+      0
+     }
+    }
+    SCR_WeaponGroup "{693AED0F320B6B10}" {
+     m_aWeaponsGroupIds {
+      0
+     }
+    }
+    SCR_WeaponGroup "{6A752D176B190AB6}" {
+     m_sWeaponGroupName "Hellfire"
+     m_aWeaponsGroupIds {
+      0
+     }
+     m_eFireMode SEQUENTIAL
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    Offset -1.9952 1.1909 0.9075
+    ActivatePhysicsOnDetaching 1
+    DeactivatePhysicsOnAtaching 1
+   }
+   WeaponTemplate "{4A54D9889D836957}Prefabs/Weapons/Core/Hellfire_carrier_uh60.et"
+  }
+  WeaponSlotComponent "{693AED08AC6648B0}" {
+   AttachType InventoryStorageSlot "{693AED08612E0F1F}" {
+    ActivatePhysicsOnDetaching 1
+    DeactivatePhysicsOnAtaching 1
+   }
+   WeaponTemplate "{4A54D9889D836957}Prefabs/Weapons/Core/Hellfire_carrier_uh60.et"
+   WeaponSlotIndex 0
+  }
+  WeaponSlotComponent "{693AED08AEBDB65E}" {
+   AttachType InventoryStorageSlot "{693AED0806B09267}" {
+    Offset 2.8807 1.1856 0.8208
+    ActivatePhysicsOnDetaching 1
+    DeactivatePhysicsOnAtaching 1
+   }
+   WeaponTemplate "{4A54D9889D836957}Prefabs/Weapons/Core/Hellfire_carrier_uh60.et"
+   WeaponSlotIndex 0
+  }
+  WeaponSlotComponent "{6A752D0AFD27CC1E}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{6A752D0A3BCD03CC}" {
+    signalsSuffix "Turret"
+   }
+   AttachType InventoryStorageSlot rocket {
+    Offset 2.1013 1.201 0.8206
+    DisablePhysicsInteraction 1
+    ActivatePhysicsOnDetaching 1
+    DeactivatePhysicsOnAtaching 1
+    UpdateReplicationParent 1
+   }
+   WeaponTemplate "{4A54D9889D836957}Prefabs/Weapons/Core/Hellfire_carrier_uh60.et"
+  }
+ }
+ coords 0.48 0 0
+}

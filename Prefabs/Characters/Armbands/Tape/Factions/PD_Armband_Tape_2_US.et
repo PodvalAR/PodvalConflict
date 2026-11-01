@@ -1,0 +1,25 @@
+GameEntity : "{8025C7E7550124C7}Prefabs/Characters/Armbands/Tape/Armband_Tape_Blue.et" {
+ ID "61E43A54A15F05C3"
+ components {
+  InventoryItemComponent "{61E43A54A15F05DC}" {
+   Attributes SCR_ItemAttributeCollection "{61E43A54A15F05D0}" {
+    ItemDisplayName SCR_InventoryUIInfo "{61E43A54A15F05EC}" {
+     Name "#WCS-Armband_Tape_Name - #AR-Faction_US"
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{6ABC97274330DC73}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{6ABC97274330DC45}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{6ABC97274330DC46}" {
+      m_AffiliatedFactionKey "US"
+      m_iOutfitFactionValue 50
+     }
+    }
+   }
+  }
+  WCS_FactionAffiliatedEquipmentComponent "{6ABC97274330DC40}" {
+   AffiliatedFaction "US"
+  }
+ }
+}
