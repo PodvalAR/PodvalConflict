@@ -1,6 +1,12 @@
 $grp GenericEntity : "{3772B47BCF3C62FB}Prefabs/Systems/MilitaryBase/ConflictBase_MOB.et" {
  {
-  coords 12076.892 32.591 10979.528
+  components {
+   SCR_CampaignMilitaryBaseComponent "{621EB97024DABD3C}" {
+    m_iRadius 65
+   }
+  }
+  coords 12888.609 39.225 12060.492
+  angles -13.218 -59.517 -2.653
  }
  {
   components {
@@ -8,7 +14,7 @@ $grp GenericEntity : "{3772B47BCF3C62FB}Prefabs/Systems/MilitaryBase/ConflictBas
     m_iRadius 65
    }
   }
-  coords 13434.455 51.687 8282.021
-  angles 0.447 -0.014 -1.79
+  coords 13334.682 40.355 7684.058
+  angles 0.714 8.716 -1.701
  }
 }

@@ -45,9 +45,8 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
      SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
       m_Value 3000
      }
-     SCR_EntityBudgetValue "{6A72E87A9BD99238}" {
+     SCR_EntityBudgetValue "{6B1AB4E7717F6C0D}" {
       m_BudgetType RANK_CAPTAIN
-      m_Value 5
      }
     }
     m_aOccupantFillCompartmentTypes +{
@@ -60,10 +59,10 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
     }
    }
   }
-  SCR_EditableVehicleComponent "{6A72E87ADA82FBF9}" {
+  SCR_EditableVehicleComponent "{6B1AB4E75A239AF1}" {
    Enabled 0
    m_EntityType VEHICLE
-   m_UIInfo SCR_EditableVehicleUIInfo "{6A72E87ADA82FBCC}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{6B1AB4E75A239AF9}" {
     Name "#AR-Vehicle_M777_Name"
     Icon "{5F6834E9954ABAC4}UI/Textures/Editor/EditableEntities/Vehicles/EditableEntity_Vehicle_Mortar.edds"
     m_Image "{A73E629DAD3FFBA9}Images/m777_transport.edds"
@@ -75,13 +74,13 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
      FACTION_US SIZE_M VEHICLE_CAR
     }
     m_EntityBudgetCost {
-     SCR_EntityBudgetValue "{6A72E87ADA82FBC9}" {
+     SCR_EntityBudgetValue "{6B1AB4E75A239AFA}" {
      }
-     SCR_EntityBudgetValue "{6A72E87ADA82FBC8}" {
+     SCR_EntityBudgetValue "{6B1AB4E75A239AC5}" {
       m_BudgetType CAMPAIGN
       m_Value 800
      }
-     SCR_EntityBudgetValue "{6A72E87ADA82FBCB}" {
+     SCR_EntityBudgetValue "{6B1AB4E75A239AC7}" {
       m_BudgetType COOLDOWN
       m_Value 1
      }
@@ -90,11 +89,11 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
      PILOT CARGO
     }
     m_aCrewEntityBudgetCost {
-     SCR_EntityBudgetValue "{6A72E87ADA82FBCA}" {
+     SCR_EntityBudgetValue "{6B1AB4E75A239AC6}" {
      }
     }
     m_aPassengerEntityBudgetCost {
-     SCR_EntityBudgetValue "{6A72E87ADA82FBD5}" {
+     SCR_EntityBudgetValue "{6B1AB4E75A239AC1}" {
       m_BudgetType AI
       m_Value 1
      }
@@ -134,15 +133,19 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
    m_fVehicleDestroyDamage 8000
    m_fVehicleSpeedDestroy 100
   }
-  TOFTS_GunIdentityComponent "{6A72E87ADA82FBDF}" {
+  TOFTS_BarrelHeatComponent "{6B1AB4E75A239ACB}" {
   }
-  TOFTS_HowitzerModeComponent "{6A72E87ADA82FBDE}" {
+  TOFTS_GunIdentityComponent "{6B1AB4E75A239AD5}" {
+  }
+  TOFTS_HowitzerModeComponent "{6B1AB4E75A239AD7}" {
    m_rSwapTargetPrefab "{54838E573DCDC027}Prefabs/Weapons/Howitzers/M777/M777_Howitzer.et"
    m_fTransitionDuration 0
    m_bIsVehicleVariant 1
    m_vSpawnOffset 0 0 0
    m_fYawOffsetDeg 0
    m_sSpawnedAnimVariableName "UnfoldState"
+  }
+  TOFTS_PreventGCComponent "{6B1AB4E75A239AD6}" {
   }
   TOFTS_TowingComponent "{689F15F04073475D}" {
    m_bCanTow 0
@@ -159,6 +162,8 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
       Differential Differential Diff_01 {
        Type Open
       }
+      Steering Steering "{6B7E0A1C5D3F9E21}" : "{2D65BD5AB26950B0}Prefabs/Vehicles/Core/Configs/Steering/Steering_NonSteeringAxle.conf" {
+      }
       Suspension Suspension "{4D8B26DFF8859A7B}" {
        MaxSteeringAngle 28
        SpringRate 150
@@ -168,8 +173,15 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
        MaxTravelDown 0.18
       }
       Wheel Wheel "{4D8B26DFFE211745}" {
+       Parent "Diff_01"
        Radius 0.4
        HandbrakeTorqueFactor 1
+      }
+      KingpinAxes {
+       AxisPosition "{6A3899DEA2C4E53C}" {
+        PivotID "v_wheel_L01"
+        Angles 90 0 0
+       }
       }
      }
      Axle "{4D8B26DF8CF2F3D8}" {
@@ -291,15 +303,16 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
       Offset 0 0.1991 3.6878
      }
     }
-    UserActionContext "{6A72E87ADA82FB33}" {
+    UserActionContext "{6B1AB4E75A239A35}" {
      ContextName "tow"
-     Position PointInfo "{6A72E87ADA82FB3D}" {
-      Offset 0 0.1727 8.0195
+     Position PointInfo "{6B1AB4E75A239A37}" {
+      Offset 0 0.6631 6.7176
      }
+     Radius 1
     }
-    UserActionContext "{6A72E87ADA82FB3C}" {
+    UserActionContext "{6B1AB4E75A239A6E}" {
      ContextName "pack"
-     Position PointInfo "{6A72E87ADA82FB3F}" {
+     Position PointInfo "{6B1AB4E75A23A231}" {
       PivotID "v_wheel_L01"
       Offset -0.2268 0 0
      }
@@ -356,28 +369,30 @@ Vehicle : "{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
      ParentContextList {
      }
     }
-    TOFTS_TowAttachAction "{6A72E87ADA82FB76}" {
+    TOFTS_TowAttachAction "{6B1AB4E75A23A228}" {
      ParentContextList {
       "tow"
      }
-     UIInfo SCR_ActionUIInfo "{6A72E87ADA82FB70}" {
+     UIInfo SCR_ActionUIInfo "{6B1AB4E75A23A22E}" {
       Name "Attach to vehicle"
      }
+     Duration 1
      m_fSearchRange 10
     }
-    TOFTS_TowDetachAction "{6A72E87ADA82FB73}" {
+    TOFTS_TowDetachAction "{6B1AB4E75A23A22C}" {
      ParentContextList {
       "tow"
      }
-     UIInfo SCR_ActionUIInfo "{6A72E87ADA82FB72}" {
+     UIInfo SCR_ActionUIInfo "{6B1AB4E75A23A22D}" {
       Name "Detach from vehicle"
      }
+     Duration 1
     }
-    TOFTS_HowitzerUnfoldAction "{6A72E87ADA82FB7D}" {
+    TOFTS_HowitzerUnfoldAction "{6B1AB4E75A23A221}" {
      ParentContextList {
       "pack"
      }
-     UIInfo SCR_ActionUIInfo "{6A72E87ADA82FB7C}" {
+     UIInfo SCR_ActionUIInfo "{6B1AB4E75A23A227}" {
       Name "Unpack"
      }
      ActionTitle "Unpack"

@@ -17,7 +17,7 @@ GenericEntity : "{D774D8C83D10DB68}Prefabs/Compositions/Slotted/SlotFlatSmall/Su
     m_EntityBudgetCost {
      SCR_EntityBudgetValue "{6A26B4788E40A0B0}" {
       m_BudgetType CAMPAIGN
-      m_Value 175
+      m_Value 266
      }
     }
     m_EntityChildrenBudgetCost {
@@ -137,6 +137,17 @@ GenericEntity : "{D774D8C83D10DB68}Prefabs/Compositions/Slotted/SlotFlatSmall/Su
   }
   GenericEntity {
    ID "62EACD0CC8BFE73D"
+   components {
+    SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+     m_aContainers {
+      SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+       m_fResourceValueMax 3000
+       m_fResourceGain 0
+       m_fResourceGainTickrate 0
+      }
+     }
+    }
+   }
    Flags 0x100000 0x403
    {
     GenericEntity {

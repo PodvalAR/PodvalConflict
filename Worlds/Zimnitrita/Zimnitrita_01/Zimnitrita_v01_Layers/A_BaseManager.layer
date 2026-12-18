@@ -86,7 +86,6 @@ SCR_GameModeCampaign GameMode_Campaign1 : "{E363105740A95BA9}Prefabs/MP/Modes/Co
   }
  }
  coords 12458.501 48.609 9805.06
- m_iControlPointsThreshold 2
 }
 SCR_LoadoutManager : "{BAA15BC173EA5FCA}Prefabs/MP/Campaign/CampaignOriginalLoadoutManager_podval_base.et" {
  coords 12458.808 48.609 9806.817

@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{15E7F617E88FEB67}Prefabs/ballistic_shield_pd.et"
+ Name "{6485047FCF9A0F0C}Prefabs/MP/Campaign/SupplyDepots/PD_SupplyCache_S_FIA_02_Campaign.et"
  Configurations {
   EntityTemplateResourceClass PC {
   }

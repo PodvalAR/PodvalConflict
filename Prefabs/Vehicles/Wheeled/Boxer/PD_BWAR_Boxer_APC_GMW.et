@@ -1,0 +1,34 @@
+Vehicle : "{DFD336AD42442295}Prefabs/Vehicles/Wheeled/Boxer/BWAR_Boxer_APC_M2.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#BWAR_Vehicle_Boxer_GMW_Name"
+    m_Image "{FF7980B2A693EF5B}UI/Textures/EditorPreviews/Vehicles/Boxer/BWAR_Boxer_GMW_APC.edds"
+    m_sFaction "US"
+    m_aAutoLabels {
+     FACTION_US VEHICLE_APC
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 2250
+     }
+     SCR_EntityBudgetValue "{6B20F1E56388DC20}" {
+      m_BudgetType RANK_LIEUTENANT
+      m_Value 4
+     }
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "US"
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Module {
+     Prefab "{5E9AA6C8CFF6DB5E}Prefabs/Vehicles/Wheeled/Boxer/VehParts/BWAR_Boxer_MM_APC_GMW.et"
+    }
+   }
+  }
+ }
+}

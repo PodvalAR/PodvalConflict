@@ -1,0 +1,76 @@
+Vehicle : "{193CAE259137911B}Prefabs/Vehicles/Wheeled/Dingo2/BWAR_Dingo2A3_2B.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B20F1F9DFD882F7}" {
+     SourceMaterial "Frame_chassis"
+     AssignedMaterial "{2491884225ADEF7D}Assets/Vehicles/Wheeled/Dingo2/Data/Tropen/Frame_chassis_3FT.emat"
+    }
+    MaterialAssignClass "{6B20F1F9DFD882FC}" {
+     SourceMaterial "Hull"
+     AssignedMaterial "{155974C8D8A0F929}Assets/Vehicles/Wheeled/Dingo2/Data/Tropen/Hull_3FT.emat"
+    }
+    MaterialAssignClass "{6B20F1F9DFD882FF}" {
+     SourceMaterial "Tires"
+     AssignedMaterial "{6BFAEA1870799D82}Assets/Vehicles/Wheeled/Dingo2/Data/Tropen/Tires_3FT.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_Image "{226CD98E7FC327FB}UI/Textures/EditorPreviews/Vehicles/Dingo2/BWAR_Dingo_3FT.edds"
+    m_sFaction "US"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE TRAIT_ARMOR TRAIT_PASSENGERS_LARGE VEHICLE_CAR BWAR_CAMO_Tropentarn
+    }
+    m_aAutoLabels {
+     FACTION_US
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 350
+     }
+     SCR_EntityBudgetValue "{5EE71CA1677C234F}" {
+      m_Value 0
+     }
+     SCR_EntityBudgetValue "{6B20F1F9C5BBF80E}" {
+      m_BudgetType RANK_CORPORAL
+      m_Value 2
+     }
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "US"
+  }
+  SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+   "Additional hit zones" {
+    SCR_FlammableHitZone Hull {
+     m_pDestructionHandler SCR_DestructionBaseHandler "{5584C42C773FDFBF}" {
+      m_sWreckModel "{B33EC8012FDA8CF9}Assets/Vehicles/Wheeled/Dingo2/Wreck/Dingo2_Wreck_3FT.xob"
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{0A01BBEDBEE27F34}Prefabs/Vehicles/Wheeled/Dingo2/VehParts/BWAR_Dingo2_Wheel_3FT.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{0A01BBEDBEE27F34}Prefabs/Vehicles/Wheeled/Dingo2/VehParts/BWAR_Dingo2_Wheel_3FT.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{0A01BBEDBEE27F34}Prefabs/Vehicles/Wheeled/Dingo2/VehParts/BWAR_Dingo2_Wheel_3FT.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{0A01BBEDBEE27F34}Prefabs/Vehicles/Wheeled/Dingo2/VehParts/BWAR_Dingo2_Wheel_3FT.et"
+    }
+    RegisteringComponentSlotInfo Antennas {
+     Prefab "{6B1E5C2A9D3F4703}Prefabs/Vehicles/Wheeled/Dingo2/VehParts/BWAR_Dingo2_Antennas_3FT.et"
+    }
+   }
+  }
+ }
+}

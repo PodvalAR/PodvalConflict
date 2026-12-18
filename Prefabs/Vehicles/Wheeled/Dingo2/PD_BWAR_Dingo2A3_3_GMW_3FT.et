@@ -1,0 +1,37 @@
+Vehicle : "{8EC742800BC8F97D}Prefabs/Vehicles/Wheeled/Dingo2/BWAR_Dingo2A3_3_M2_3FT.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  BWAR_ReserveMagazineComponent "{B2180FFA966FC050}" {
+   m_sMagazinePrefab "{E4D1E0872485EDF7}Prefabs/Weapons/Magazines/BWAR_Belt_40mm_GMW_32rnd_Base.et"
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#BWAR_Vehicle_Dingo2_A33_PatSich_GMW_Name"
+    m_Image "{51D74D1B35A93651}UI/Textures/EditorPreviews/Vehicles/Dingo2/BWAR_Dingo_3FT_GMW.edds"
+    m_sFaction "US"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE TRAIT_ARMOR TRAIT_ARMED TRAIT_PASSENGERS_SMALL VEHICLE_CAR BWAR_CAMO_Tropentarn
+    }
+    m_aAutoLabels {
+     FACTION_US
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 1500
+     }
+     SCR_EntityBudgetValue "{6B20F1FFCFAE07F9}" {
+      m_BudgetType RANK_LIEUTENANT
+      m_Value 4
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{D2039C11C42619B8}Prefabs/Weapons/Core/Turret_FLW200_GMW_Dingo_3FT.et"
+    }
+   }
+  }
+ }
+}

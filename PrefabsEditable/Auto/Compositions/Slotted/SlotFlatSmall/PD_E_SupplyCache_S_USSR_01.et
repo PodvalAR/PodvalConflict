@@ -1,18 +1,155 @@
 GenericEntity : "{E8B6339148792C0E}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_FIA_01.et" {
  ID "5282DCB5DFC8538F"
  components {
+  Persistence "{6AF52468C9ADCC1F}" {
+  }
+  FactionAffiliationComponent "{6AF52468F6C0EE4B}" {
+   "faction affiliation" "USSR"
+  }
+  RigidBody "{6AF524689E0A7BB4}" {
+   ResponseIndex "NoCollision"
+   Geometries {
+    PhysicsBoxGeometry UserActions {
+     LayerPreset "Interaction"
+    }
+   }
+   Static 1
+  }
+  SCR_CampaignBuildingCompositionComponent "{6AF524698D125AB9}" {
+   m_AudioSourceConfigurationSpawn SCR_AudioSourceConfiguration "{6AF5246956C8A12B}" {
+    m_sSoundProject "{F76981ECA6DC2674}Sounds/Editor/BaseBuilding/Editor_BaseBuilding.acp"
+    m_sSoundEventName "SOUND_BUILD_GENERIC"
+   }
+   m_AudioSourceConfigurationDespawn SCR_AudioSourceConfiguration "{6AF52469796B69A9}" {
+    m_sSoundProject "{F76981ECA6DC2674}Sounds/Editor/BaseBuilding/Editor_BaseBuilding.acp"
+    m_sSoundEventName "SOUND_DESTROY_GENERIC"
+    m_eFlags 5
+   }
+  }
   SCR_EditableEntityComponent "{5E5CB307E5F9C3C9}" {
    m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
     m_sFaction "USSR"
     m_aAuthoredLabels {
      ENTITYTYPE_COMPOSITION SLOT_FLAT_SMALL TRAIT_SUPPLYSTORAGE_SMALL TRAIT_FORTIFICATION SERVICE_SUPPLY_STORAGE
     }
+    m_aAutoLabels {
+     FACTION_USSR
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5E669965E7CCC9AB}" {
+      m_Value 200
+     }
+    }
+    m_EntityChildrenBudgetCost {
+     SCR_EntityBudgetValue "{5E5CB307E5FDDD3F}" {
+      m_Value 2
+     }
+     SCR_EntityBudgetValue "{5E5CB307E5FEE164}" {
+      m_Value 12
+     }
+    }
+    m_SlotPrefab "{7FD4E6A668B4537A}Prefabs/Compositions/Misc/FreeRoamBuilding/Layouts/FRB_SlotFLatSmall.et"
    }
+   m_bVisible 1
+  }
+  SCR_ServicePointComponent "{6AF5246BADFDFEED}" {
+   m_eBuildingLabel SERVICE_SUPPLY_STORAGE
+   m_sDelegatePrefab "{2405A3F81DDC4FD9}Prefabs/Systems/Services/ServicePointDelegate_SupplyDepot.et"
+  }
+  SCR_SlotCompositionComponent "{52CAE30B655050CF}" {
+   m_SlotPrefab "{7FD4E6A668B4537A}Prefabs/Compositions/Misc/FreeRoamBuilding/Layouts/FRB_SlotFLatSmall.et"
   }
   ActionsManagerComponent "{5D66ED1096104FD8}" {
    additionalActions {
     SCR_CampaignBuildingDisassemblyUserAction "{66F87AAA0DDFF5C3}" {
      Duration 0
+    }
+   }
+  }
+ }
+ {
+  GenericEntity {
+   ID "5D45393FCDDCFA0B"
+   components {
+    SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+     m_aContainers {
+      SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+       m_fResourceGain 0
+       m_fResourceGainTickrate 0
+      }
+     }
+     m_aEncapsulators {
+      SCR_ResourceEncapsulator "{5DAD1D48DACE9DE8}" {
+       m_aActions {
+        SCR_ResourceEncapsulatorActionChangeOnEmptyBehavior "{5DE296D4A665ABCD}" {
+        }
+        SCR_ResourceEncapsulatorActionChangeRights "{5DE296D4A1E062AF}" {
+        }
+       }
+      }
+     }
+     m_aConsumers {
+      SCR_ResourceConsumer "{5DE4B6C41E28EB13}" {
+      }
+     }
+     m_eDebugVisualizationFlags 10
+    }
+   }
+   {
+    GenericEntity {
+     ID "5D45393FFA2FEF00"
+     components {
+      Persistence "{65D67D5684A11FED}" {
+       Flags 0 0x1
+      }
+      SCR_ResourceComponent "{5D247A59598D71AE}" {
+       m_aContainers {
+        SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+         m_fResourceValueCurrent 0
+        }
+       }
+       m_aConsumers {
+        SCR_ResourceConsumer "{5D3CDAE76719C077}" {
+        }
+       }
+       m_aGenerators {
+        SCR_ResourceGenerator "{5D3CDAE701F5A224}" {
+        }
+       }
+       m_eDebugVisualizationFlags CONTAINER
+      }
+     }
+    }
+    GenericEntity {
+     ID "5D45393FFA2FEF1C"
+     components {
+      SCR_ResourceComponent "{5D247A59598D71AE}" {
+       m_aContainers {
+        SCR_ResourceContainer "{5D3CDAE74F1A6127}" {
+         m_fResourceValueCurrent 0
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  GenericEntity {
+   ID "5E330D6FDCD30C24"
+   components {
+    SCR_ResourceComponent "{5E3298BE225F0743}" {
+     m_aConsumers {
+      SCR_ResourceConsumer "{5E3298A9D628A54F}" {
+       m_fResourceRange 0
+       m_fBuyMultiplier 0
+      }
+     }
+     m_aGenerators {
+      SCR_ResourceGenerator "{5E3298A9DB3BDCA7}" {
+       m_fResourceMultiplier 0
+       m_fStorageRange 0
+      }
+     }
     }
    }
   }

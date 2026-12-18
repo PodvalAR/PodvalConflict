@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{AA36F19DE0A0B64D}Prefabs/PD_M32_MGL.et"
+ Name "{5CDC314CCF2E8752}Prefabs/Vehicles/Helicopters/Mi28/PD_Mi_28_Havoc_Russia.et"
  Configurations {
   EntityTemplateResourceClass PC {
   }

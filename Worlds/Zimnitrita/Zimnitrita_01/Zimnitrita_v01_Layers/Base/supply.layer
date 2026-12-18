@@ -1,0 +1,145 @@
+$grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupplyDepot.et" {
+ {
+  coords 13508.296 58.312 11477.827
+  angles 0 -11.635 0
+ }
+ {
+  coords 11466.202 15.5 10725.343
+ }
+ {
+  coords 12723.835 51.813 9669.413
+ }
+ {
+  coords 11503.237 45.677 9001.864
+ }
+ {
+  coords 13519.219 54.813 8823.186
+ }
+ {
+  coords 12315.006 24.937 7300.538
+ }
+}
+$grp GenericEntity : "{47789BA6E9CA2928}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_03_Campaign.et" {
+ {
+  coords 11475.689 15.5 10715.18
+  angles 0 -65.121 0
+ }
+ {
+  coords 11469.818 15.5 10703.765
+  angles 0 -63.612 0
+ }
+ {
+  coords 11472.286 15.5 10738.814
+  angles 0 -135.238 0
+ }
+ {
+  coords 11665.82 40.929 9971.279
+  angles 0 140.227 0
+ }
+ {
+  coords 11831.394 39.007 10107.688
+  angles 0 -136.933 0
+ }
+ {
+  coords 11849.617 39 10123.011
+  angles 0 37.942 0
+ }
+ {
+  coords 12364.051 29.844 10185.794
+  angles 0 -107.713 0
+ }
+ {
+  coords 12614.038 40.944 10036.376
+  angles 0 20.769 0
+ }
+ {
+  coords 12716.488 51.813 9672.356
+  angles 0 85.484 0
+ }
+ {
+  coords 12716.435 51.813 9660.069
+  angles 0 87.019 0
+ }
+ {
+  coords 12728.863 51.813 9676.37
+  angles 0 174.11 0
+ }
+ {
+  coords 12288.75 44.938 9446.648
+  angles 0 -78.794 0
+ }
+ {
+  coords 11500.091 45.566 9014.774
+  angles 0 90.325 0
+ }
+ {
+  coords 11499.409 45.628 9001.272
+  angles 0 89.414 0
+ }
+ {
+  coords 11499.083 45.522 8988.25
+  angles 0 91.438 0
+ }
+}
+$grp GenericEntity : "{8576AB93B8D2708F}Prefabs/MP/Campaign/SupplyDepots/SupplyCache_S_FIA_03_Campaign_HQC.et" {
+ {
+  coords 13515.753 56.926 11477.256
+  angles 0 -102.386 0
+  {
+   GenericEntity {
+    ID "5D45393876460D01"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 13506.728 57.516 11491.048
+  angles 0 77.058 0
+  {
+   GenericEntity {
+    ID "5D45393876460D01"
+    components {
+     SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
+      m_aContainers {
+       SCR_ResourceContainerVirtual "{5D8AA552C6324D54}" {
+        m_bEnableResourceGain 1
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 13515.776 54.931 8817.064
+  angles 0.578 102.491 -0.185
+ }
+ {
+  coords 13518.635 54.564 8828.154
+  angles 0 104.169 0
+ }
+ {
+  coords 12306.169 24.982 7300.588
+  angles 0 89.931 0
+ }
+ {
+  coords 12305.476 25 7288.43
+  angles 0 89.938 0
+ }
+ {
+  coords 12305.476 25 7288.43
+  angles 0 89.938 0
+ }
+ {
+  coords 12320.151 24.9 7319.096
+  angles 0 179.009 0
+ }
+}

@@ -16,6 +16,16 @@ GenericEntity : "{A89BC9D55FFB4CD8}Prefabs/Weapons/MachineGuns/PKM/MG_PKM.et" {
       Prefab "{D9C50A954F8CAC2E}Prefabs/Weapons/Attachments/Rails/b51/b51.et"
      }
     }
+    AttachmentSlotComponent "{6AC67C30843F8602}" {
+     AttachmentSlot RHS_SlidingInventoryStorageSlot optic {
+      PivotID "w_topcover"
+      Offset 0 0.059 -0.1844
+      m_fMaximumPositiveSlideOffset 0.11
+      m_fMaximumNegativeSlideOffset -0.07
+     }
+     AttachmentType AttachmentOpticsRIS1913Medium "{6AC67C316FFE8C90}" {
+     }
+    }
     AttachmentSlotComponent "{B502E4DC8A9E835E}" {
      AttachmentSlot InventoryStorageSlot optics {
       PivotID "w_topcover"
@@ -25,7 +35,7 @@ GenericEntity : "{A89BC9D55FFB4CD8}Prefabs/Weapons/MachineGuns/PKM/MG_PKM.et" {
      components {
       AttachmentSlotComponent "{6AB705DCCD3DB75C}" {
        AttachmentSlot InventoryStorageSlot Muzzle {
-        PivotID "slot_barrel_muzzle"
+        PivotID "w_topcover"
        }
        AttachmentType AttachmentMuzzle762_54 "{6AB705DCCD3DB4A5}" {
        }

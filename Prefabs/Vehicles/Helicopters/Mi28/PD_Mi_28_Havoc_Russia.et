@@ -1,0 +1,57 @@
+Vehicle : "{925719CFC314F929}Prefabs/Vehicles/Helicopters/Mi28/Mi_28_Havoc.et" {
+ ID "57DA6675519A417B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B24B4556577EBBA}" {
+     SourceMaterial "Mi28n_hull_top_MTL"
+     AssignedMaterial "{2D8D4F80FBDEF096}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_hull_top_MTL_Russland.emat"
+    }
+    MaterialAssignClass "{6B24B4556577EB8F}" {
+     SourceMaterial "Mi28n_bottom_hull_MTL"
+     AssignedMaterial "{BBF7999B4311922A}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_bottom_hull_MTL_Russland.emat"
+    }
+    MaterialAssignClass "{6B24B4556577EB8E}" {
+     SourceMaterial "Mi28n_hull_details_MTL"
+     AssignedMaterial "{AF902A8E420548C9}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_hull_details_MTL_Russland.emat"
+    }
+    MaterialAssignClass "{6B24B4556577EB88}" {
+     SourceMaterial "Mi28n_tail_MTL"
+     AssignedMaterial "{B524E734D7C8980F}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_tail_MTL_Russland.emat"
+    }
+    MaterialAssignClass "{6B24B4556577EB8B}" {
+     SourceMaterial "Mi28n_Engines_MTL"
+     AssignedMaterial "{3B3783301ABCC2CF}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_Engines_MTL_Russland.emat"
+    }
+    MaterialAssignClass "{6B24B4556577EB8A}" {
+     SourceMaterial "Mi28n_wing_det_MTL"
+     AssignedMaterial "{0DF10B2773D8E408}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_wing_det_MTL_Russland.emat"
+    }
+    MaterialAssignClass "{6B24B4556577EB97}" {
+     SourceMaterial "Mi28n_Doors_MTL"
+     AssignedMaterial "{DCED7CFE5D8F6447}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_Doors_MTL_Russland.emat"
+    }
+    MaterialAssignClass "{6B24B4556577EB90}" {
+     SourceMaterial "Mi28n_Land_gear_RLB_MTL"
+     AssignedMaterial "{9234DD1D5735ADE1}Assets/Vehicles/Helicopters/Mi28/Data/Tarn/Russland/Mi28n_Land_gear_RLB_MTL_Russland.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Mi-28 Havoc (Russian 3-Tone)"
+    m_Image "{0387442C5A6B0392}UI/Textures/Thumbnails/Mi28/Mi28_06_TwoToneGreen_2048x1024_RGB8.edds"
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 2500
+     }
+     SCR_EntityBudgetValue "{6B24B4550170FCCD}" {
+      m_BudgetType RANK_CAPTAIN
+      m_Value 5
+     }
+    }
+   }
+  }
+ }
+ coords 1164.598 38.692 2847.714
+}

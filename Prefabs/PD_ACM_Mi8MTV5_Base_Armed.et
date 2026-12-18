@@ -1,0 +1,60 @@
+Vehicle : "{21E2DE86AB1F5290}Prefabs/ACM_Mi8MTV5_Base.et" {
+ ID "2305ACF2050D9727"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B20F1E35FECB4C0}" {
+     SourceMaterial "ACM_Mi8MTV5_FuzMi8"
+     AssignedMaterial "{2B413E0893CB5D25}Assets/Materials/ACM_Mi8MTV5_BodyBase.emat"
+    }
+   }
+  }
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     AutoConnectToTurret "ACM_Mi8MTV5_Weapons"
+     AutoConnectContextIndices 0x8 0
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ACM Mi-8MTV-5 Base (Armed)"
+    Icon "{BFBA42C85CB25019}UI/Textures/Editor/EditableEntities/Vehicles/EditableEntity_Vehicle_Helicopter.edds"
+    m_Image "{1D07905CA1FC423A}Assets/Thumbnails/Mi8_Base_Armed_Preview.edds"
+    m_sFaction "USSR"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE FACTION_USSR VEHICLE_HELICOPTER
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 2500
+     }
+     SCR_EntityBudgetValue "{6B20F1E31DC54DDD}" {
+      m_BudgetType RANK_CAPTAIN
+      m_Value 5
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WeaponRackSlotInfo Hardpoints {
+     PivotID ""
+     Offset 0 0 0
+     MergePhysics 1
+     Prefab "{A92504DEF07A5681}Prefabs/Weapons/ACM_Mi8MTV5_WeaponCarrier_Base.et"
+     DisablePhysicsInteraction 1
+     InheritParentSkeleton 0
+     RegisterActions 1
+     RegisterDamage 1
+     RegisterWeapons 1
+     RegisterCompartments 1
+     RegisterActionSignals 1
+    }
+   }
+  }
+ }
+ coords 6764.087 2.865 3538.65
+ angles 0 -166.027 0
+}

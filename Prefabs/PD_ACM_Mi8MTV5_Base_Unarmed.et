@@ -1,0 +1,37 @@
+Vehicle : "{21E2DE86AB1F5290}Prefabs/ACM_Mi8MTV5_Base.et" {
+ ID "2305ACF2050D9727"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B20F1E2C1C71262}" {
+     SourceMaterial "ACM_Mi8MTV5_FuzMi8"
+     AssignedMaterial "{2B413E0893CB5D25}Assets/Materials/ACM_Mi8MTV5_BodyBase.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "ACM Mi-8MTV-5 Base (Transport)"
+    Icon "{BFBA42C85CB25019}UI/Textures/Editor/EditableEntities/Vehicles/EditableEntity_Vehicle_Helicopter.edds"
+    m_Image "{0501DAA792EE4F4C}Assets/Thumbnails/Mi8_Base_Unarmed_Preview.edds"
+    m_sFaction "USSR"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE FACTION_USSR VEHICLE_HELICOPTER FACTION_USSR
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 1050
+     }
+     SCR_EntityBudgetValue "{5EE71CA1677C234F}" {
+     }
+     SCR_EntityBudgetValue "{6B20F1E2B97B02A8}" {
+      m_BudgetType RANK_SERGEANT
+      m_Value 3
+     }
+    }
+   }
+  }
+ }
+ coords 0 0 0
+ angles 0 -175.351 0
+}

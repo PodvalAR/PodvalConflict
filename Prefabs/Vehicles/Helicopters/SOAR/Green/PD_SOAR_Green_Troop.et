@@ -1,0 +1,33 @@
+Vehicle : "{7652C9FBC4D3AA4C}Prefabs/Vehicles/Helicopters/SOAR/Base/SOAR_Troop.et" {
+ ID "57DA6675519A417B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B20F1E0A0765934}" {
+     SourceMaterial "body"
+     AssignedMaterial "{538D13ADA8051B3E}Assets/Vehicles/Helicopters/SOAR/Data/SOAR_Body_Green.emat"
+    }
+    MaterialAssignClass "{6B20F1E0A076593C}" {
+     SourceMaterial "head"
+     AssignedMaterial "{1E59DBE19962B701}Assets/Vehicles/Helicopters/SOAR/Data/SOAR_Head.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "HH-60W Green (Troop)"
+    m_Image "{53A2E5F0F31B8856}Thumbnails/MH60_10.edds"
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 1250
+     }
+     SCR_EntityBudgetValue "{6B20F1E019B04798}" {
+      m_BudgetType RANK_SERGEANT
+      m_Value 3
+     }
+    }
+   }
+  }
+ }
+ coords 1211.682 39 2203.427
+}

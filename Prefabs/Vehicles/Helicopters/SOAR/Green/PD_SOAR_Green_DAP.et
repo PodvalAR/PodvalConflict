@@ -1,0 +1,40 @@
+Vehicle : "{6ACF5A00F1C0007D}Prefabs/Vehicles/Helicopters/SOAR/Base/SOAR_DAP.et" {
+ ID "57DA6675519A417B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B20F1E15D27977B}" {
+     SourceMaterial "body"
+     AssignedMaterial "{538D13ADA8051B3E}Assets/Vehicles/Helicopters/SOAR/Data/SOAR_Body_Green.emat"
+    }
+    MaterialAssignClass "{6B20F1E15D279740}" {
+     SourceMaterial "head"
+     AssignedMaterial "{1E59DBE19962B701}Assets/Vehicles/Helicopters/SOAR/Data/SOAR_Head.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "HH-60W Green (DAP)"
+    m_Image "{4E064A4C910757E4}Thumbnails/MH60_09.edds"
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 2750
+     }
+     SCR_EntityBudgetValue "{6B20F1E0C59B8816}" {
+      m_BudgetType RANK_CAPTAIN
+      m_Value 5
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WeaponRackSlotInfo Hardpoints {
+     Prefab "{6ACF5A00F1E00001}Prefabs/Vehicles/Helicopters/SOAR/Weapons/SOAR_DAP_WeaponCarrier_Green.et"
+    }
+   }
+  }
+ }
+ coords 1231.117 39 2214.473
+}

@@ -29,7 +29,7 @@ Vehicle : "{1B8EB269EECA2DF9}Prefabs/Vehicles/Wheeled/LAV25/LAV25_base.et" {
     Name "LAV-25A2 (Olive)"
     m_Image "{EB19778A054DF54D}lav_25a2_g.edds"
     m_aAutoLabels {
-     FACTION_US FACTION_RHS_USAF SIZE_M SIZE_S VEHICLE_TRUCK
+     FACTION_US FACTION_RHS_USAF SIZE_M SIZE_S
     }
     m_EntityBudgetCost {
      SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {

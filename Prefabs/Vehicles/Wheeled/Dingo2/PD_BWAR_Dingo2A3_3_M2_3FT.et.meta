@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{207E9E4AC357F6D8}Prefabs/Vehicles/Wheeled/Dingo2/PD_BWAR_Dingo2A3_3_M2_3FT.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

@@ -13,6 +13,18 @@ SCR_ChimeraCharacter : "{8D89B17BCFBFAE44}Prefabs/Characters/Campaign/Final/BLUF
     }
    }
   }
+  SCR_CharacterControllerComponent "{520EA1D2F659CEA5}" {
+   LegsDamageCanMoveThreshold 0.3
+   "Minimum walk speed" 0.15
+   "Minimum crouch speed" 0.2
+   "Minimum prone speed" 0.3
+  }
+  SCR_CharacterStaminaComponent "{520EA1D2F659C824}" {
+   StaminaDrainSprint -0.096
+   EncumbranceMassMax 115
+   EncumbranceDrainMax -0.8
+   WeaponPartialLoweringTimes 5.5 35
+  }
   SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
    m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
     m_aAuthoredLabels {
